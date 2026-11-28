@@ -11,17 +11,17 @@
   <img src="https://img.shields.io/badge/Open%20to-Internships-ff4fa3?style=for-the-badge&labelColor=0d0d0d" alt="Open to internships" />
 </p>
 
-## 👩🏻‍💻 About me
+## ݁ ˖Ი𐑼⋆ About me
 
 Student and software developer focused on **Flutter, Java & Dart**.
 I care about **UI/UX**, **clean architecture** and building digital products that people enjoy using.
 
-- 📱 Building **hybrid mobile apps** with Flutter and Dart
-- ☕ Solid programming base in **Java** and **JavaScript** — back-end logic, API consumption and web fundamentals
-- 🧱 Interested in clean architecture, state management and Firebase
-- 🎯 **Currently looking for an internship**
+-  Building **hybrid mobile apps** with Flutter and Dart
+-  Solid programming base in **Java** and **JavaScript** — back-end logic, API consumption and web fundamentals
+-  Interested in clean architecture, state management and Firebase
+-  **Currently looking for an internship**
 
-## 🛠️ Tech stack
+##  Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,java,js,firebase,git,github,vscode,figma&theme=dark" alt="Flutter, Dart, Java, JavaScript, Firebase, Git, GitHub, VS Code, Figma" />
@@ -37,7 +37,7 @@ Institutional mobile app to manage communication and marketing requests at a col
 
 > The public version uses fictional data only.
 
-## 📊 GitHub stats
+## 𑄝੭ GitHub stats
 
 <p align="center">
   <img height="165" alt="GitHub stats"
@@ -46,7 +46,7 @@ Institutional mobile app to manage communication and marketing requests at a col
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=6abri3llarondon-create&layout=compact&bg_color=0d0d0d&title_color=ff4fa3&text_color=ffffff&border_color=ff4fa3" />
 </p>
 
-## 🟡 Contributions
+##  Contributions
 
 <!-- Generated daily by .github/workflows/pacman.yml (branch "output"). -->
 <picture>
